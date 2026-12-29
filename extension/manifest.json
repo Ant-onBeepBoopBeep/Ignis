@@ -1,0 +1,2 @@
+{"manifest_version":3,"name":"Игнис","version":"1.0.1","description":"Сбор глав из открытого чата Telegram Web для приложения Игнис.","permissions":["activeTab","scripting"],"action":{"default_title":"Игнис — собрать главы"},"background":{"service_worker":"start.js"}}
+
